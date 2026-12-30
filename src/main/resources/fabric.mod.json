@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "skibidi",
+  "version": "1.0.0",
+  "name": "Skibidi Client",
+  "description": "Spear and mace training client. Coaches your timing, never presses anything for you.",
+  "environment": "client",
+  "entrypoints": { "client": ["skibidi.SkibidiClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}
